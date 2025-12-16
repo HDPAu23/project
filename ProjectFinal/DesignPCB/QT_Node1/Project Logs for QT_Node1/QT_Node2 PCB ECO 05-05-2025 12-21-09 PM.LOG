@@ -1,0 +1,60 @@
+Removed Pin From Net: NetName=LED5 Pin=R14-1
+Removed Pin From Net: NetName=NetLED8_1 Pin=R14-2
+Removed Member From Class: ClassName=QT_Node1 Member=BOOT3
+Removed Member From Class: ClassName=QT_Node1 Member=C17
+Removed Member From Class: ClassName=QT_Node1 Member=C18
+Removed Member From Class: ClassName=QT_Node1 Member=C19
+Removed Member From Class: ClassName=QT_Node1 Member=C20
+Removed Member From Class: ClassName=QT_Node1 Member=C21
+Removed Member From Class: ClassName=QT_Node1 Member=C22
+Removed Member From Class: ClassName=QT_Node1 Member=C23
+Removed Member From Class: ClassName=QT_Node1 Member=C24
+Removed Member From Class: ClassName=QT_Node1 Member=ESP3
+Removed Member From Class: ClassName=QT_Node1 Member=LED12
+Removed Member From Class: ClassName=QT_Node1 Member=LED13
+Removed Member From Class: ClassName=QT_Node1 Member=LED14
+Removed Member From Class: ClassName=QT_Node1 Member=R22
+Removed Member From Class: ClassName=QT_Node1 Member=R23
+Removed Member From Class: ClassName=QT_Node1 Member=R26
+Removed Member From Class: ClassName=QT_Node1 Member=R27
+Removed Member From Class: ClassName=QT_Node1 Member=RESET3
+Removed Member From Class: ClassName=QT_Node1 Member=U4
+Added Component: Designator=R15(SM-0805)
+Added Pin To Net: NetName=LED4 Pin=R14-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R14-2
+Added Pin To Net: NetName=LED5 Pin=R14-1
+Added Pin To Net: NetName=NetLED8_1 Pin=R14-2
+Added Pin To Net: NetName=3V3 Pin=R7-1
+Added Pin To Net: NetName=IO0 Pin=R7-2
+Added Member To Class: ClassName=QT_Node1 Member=Component BOOT1 SW-SMD
+Added Member To Class: ClassName=QT_Node1 Member=Component C1 MCP2515
+Added Member To Class: ClassName=QT_Node1 Member=Component C2 107C
+Added Member To Class: ClassName=QT_Node1 Member=Component C3 Header4
+Added Member To Class: ClassName=QT_Node1 Member=Component C4 Header2
+Added Member To Class: ClassName=QT_Node1 Member=Component C5 104
+Added Member To Class: ClassName=QT_Node1 Member=Component C6 106
+Added Member To Class: ClassName=QT_Node1 Member=Component C7 106
+Added Member To Class: ClassName=QT_Node1 Member=Component C8 104
+Added Member To Class: ClassName=QT_Node1 Member=Component DEN1 SW-SMD
+Added Member To Class: ClassName=QT_Node1 Member=Component DENPHA1 SW-SMD
+Added Member To Class: ClassName=QT_Node1 Member=Component ESP1 ESP32
+Added Member To Class: ClassName=QT_Node1 Member=Component LED1 LED
+Added Member To Class: ClassName=QT_Node1 Member=Component LED2 LED
+Added Member To Class: ClassName=QT_Node1 Member=Component LED3 LED
+Added Member To Class: ClassName=QT_Node1 Member=Component R1 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R2 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R3 10K
+Added Member To Class: ClassName=QT_Node1 Member=Component R4 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R5 10K
+Added Member To Class: ClassName=QT_Node1 Member=Component R6 10K
+Added Member To Class: ClassName=QT_Node1 Member=Component R7 10K
+Added Member To Class: ClassName=QT_Node1 Member=Component R9 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R10 1K
+Added Member To Class: ClassName=QT_Node3 Member=Component R12 1K
+Added Member To Class: ClassName=QT_Node3 Member=Component R15 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component RESET1 SW-SMD
+Added Member To Class: ClassName=QT_Node1 Member=Component S1 MTS103
+Added Member To Class: ClassName=QT_Node1 Member=Component U1 AMS1117
+Added Room: Name=QT_Node1
+Added Room: Name=QT_Node2
+Added Room: Name=QT_Node3

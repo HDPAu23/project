@@ -1,0 +1,67 @@
+Added Component: Designator=BOOT1(SW-SMD)
+Added Component: Designator=C1(CAPC7343-STAR)
+Added Component: Designator=C2(SM-0805)
+Added Component: Designator=C3(SM-0805)
+Added Component: Designator=C4(SM-0805)
+Added Component: Designator=C5(SM-0805)
+Added Component: Designator=ESP1(ESP_WROOM_32)
+Added Component: Designator=LED1(LED-0805-Red)
+Added Component: Designator=R1(SM-0805)
+Added Component: Designator=R2(SM-0805)
+Added Component: Designator=R3(SM-0805)
+Added Component: Designator=RESET1(SW-SMD)
+Added Component: Designator=U1(SOT223-4N)
+Added Pin To Net: NetName=IO0 Pin=BOOT1-1
+Added Pin To Net: NetName=GND Pin=BOOT1-2
+Added Pin To Net: NetName=3V3 Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=IO0 Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=5V Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=3V3 Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=EN Pin=C5-2
+Added Pin To Net: NetName=GND Pin=ESP1-1
+Added Pin To Net: NetName=3V3 Pin=ESP1-2
+Added Pin To Net: NetName=EN Pin=ESP1-3
+Added Pin To Net: NetName=GND Pin=ESP1-15
+Added Pin To Net: NetName=IO0 Pin=ESP1-25
+Added Pin To Net: NetName=GND Pin=ESP1-38
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=GND Pin=ESP1-39
+Added Pin To Net: NetName=NetLED1_1 Pin=LED1-1
+Added Pin To Net: NetName=GND Pin=LED1-2
+Added Pin To Net: NetName=VCC Pin=R1-1
+Added Pin To Net: NetName=IO0 Pin=R1-2
+Added Pin To Net: NetName=VCC Pin=R2-1
+Added Pin To Net: NetName=EN Pin=R2-2
+Added Pin To Net: NetName=3V3 Pin=R3-1
+Added Pin To Net: NetName=NetLED1_1 Pin=R3-2
+Added Pin To Net: NetName=EN Pin=RESET1-1
+Added Pin To Net: NetName=GND Pin=RESET1-2
+Added Pin To Net: NetName=GND Pin=U1-1
+Added Pin To Net: NetName=3V3 Pin=U1-2
+Added Pin To Net: NetName=5V Pin=U1-3
+Added Member To Class: ClassName=QT_Node1 Member=Component BOOT1 SW-SMD
+Added Member To Class: ClassName=QT_Node1 Member=Component C1 107C
+Added Member To Class: ClassName=QT_Node1 Member=Component C2 104
+Added Member To Class: ClassName=QT_Node1 Member=Component C3 106
+Added Member To Class: ClassName=QT_Node1 Member=Component C4 106
+Added Member To Class: ClassName=QT_Node1 Member=Component C5 104
+Added Member To Class: ClassName=QT_Node1 Member=Component ESP1 ESP32
+Added Member To Class: ClassName=QT_Node1 Member=Component LED1 LED
+Added Member To Class: ClassName=QT_Node1 Member=Component R1 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R2 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R3 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component RESET1 SW-SMD
+Added Member To Class: ClassName=QT_Node1 Member=Component U1 AMS1117
+Added Room: Name=QT_Node1

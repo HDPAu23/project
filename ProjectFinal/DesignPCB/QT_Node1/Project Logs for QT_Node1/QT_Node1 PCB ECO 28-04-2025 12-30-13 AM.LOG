@@ -1,0 +1,43 @@
+Removed Pin From Net: NetName=3V3 Pin=C1-1
+Removed Pin From Net: NetName=GND Pin=C1-2
+Removed Pin From Net: NetName=3V3 Pin=ESP1-2
+Removed Pin From Net: NetName=GND Pin=ESP1-15
+Removed Pin From Net: NetName=NetLED3_1 Pin=LED1-1
+Removed Pin From Net: NetName=3V3 Pin=R1-1
+Removed Pin From Net: NetName=IO0 Pin=R1-2
+Removed Pin From Net: NetName=3V3 Pin=R2-1
+Removed Pin From Net: NetName=EN Pin=R2-2
+Removed Pin From Net: NetName=3V3 Pin=R5-1
+Removed Pin From Net: NetName=NetLED3_1 Pin=R5-2
+Added Component: Designator=C2(CAPC7343-STAR)
+Added Component: Designator=LED3(LED-0805-Red)
+Added Component: Designator=R7(SM-0805)
+Added Component: Designator=R8(SM-0805)
+Added Component: Designator=R9(SM-0805)
+Added Pin To Net: NetName=SCK Pin=C1-2
+Added Pin To Net: NetName=NetLED1_1 Pin=LED1-1
+Added Pin To Net: NetName=NetLED3_1 Pin=LED1-1
+Added Pin To Net: NetName=GND Pin=LED1-2
+Added Pin To Net: NetName=LED1 Pin=R1-1
+Added Pin To Net: NetName=NetLED1_1 Pin=R1-2
+Added Pin To Net: NetName=LED2 Pin=R2-1
+Added Pin To Net: NetName=NetLED2_1 Pin=R2-2
+Added Pin To Net: NetName=DEN Pin=R5-1
+Added Pin To Net: NetName=3V3 Pin=R5-2
+Added Pin To Net: NetName=3V3 Pin=R1-1
+Added Pin To Net: NetName=IO0 Pin=R1-2
+Added Pin To Net: NetName=3V3 Pin=R2-1
+Added Pin To Net: NetName=EN Pin=R2-2
+Added Pin To Net: NetName=3V3 Pin=R5-1
+Added Pin To Net: NetName=NetLED3_1 Pin=R5-2
+Added Pin To Net: NetName=NetC2_1 Pin=C1-1
+Added Pin To Net: NetName=NetC2_1 Pin=ESP1-2
+Added Net: Name=NetC2_1
+Added Pin To Net: NetName=NetC2_2 Pin=C1-2
+Added Pin To Net: NetName=NetC2_2 Pin=ESP1-5
+Added Net: Name=NetC2_2
+Added Member To Class: ClassName=QT_Node1 Member=Component C2 107C
+Added Member To Class: ClassName=QT_Node1 Member=Component LED3 LED
+Added Member To Class: ClassName=QT_Node1 Member=Component R7 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R8 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R9 1K

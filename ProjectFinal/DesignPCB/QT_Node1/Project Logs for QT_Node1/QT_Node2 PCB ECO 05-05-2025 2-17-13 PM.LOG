@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=LED5 Pin=R14-1
+Removed Pin From Net: NetName=NetLED8_1 Pin=R14-2
+Removed Pin From Net: NetName=GND Pin=U3-4
+Removed Member From Class: ClassName=QT_Node2 Member=C?
+Change Component DesignItemId : Designator=U3 Old DesignItemId=ADA386 New DesignItemId=DHT11_Module
+Change Component Comment : Designator=U3 Old Comment=DHT11 New Comment=DHT11_Module
+Change Component Description : Designator=U3 Old Description=DHT11 basic temperature-humidity sensor + extras New Description=Temperature & Humidity Sensor, 3.3V-5V, 5mA
+Change Component Library : Designator=U3 Old Library=DHT11.IntLib New Library=SMIOT_Lib_Schematic.SchLib
+Added Component: Designator=R15(SM-0805)
+Added Pin To Net: NetName=LED4 Pin=R14-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R14-2
+Added Pin To Net: NetName=LED5 Pin=R14-1
+Added Pin To Net: NetName=NetLED8_1 Pin=R14-2
+Added Pin To Net: NetName=GND Pin=U3-3
+Added Member To Class: ClassName=QT_Node3 Member=Component R15 1K

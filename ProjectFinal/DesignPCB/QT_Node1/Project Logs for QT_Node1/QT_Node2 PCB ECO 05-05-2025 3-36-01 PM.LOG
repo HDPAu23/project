@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=GND Pin=C18-2
+Removed Pin From Net: NetName=LED5 Pin=R14-1
+Removed Pin From Net: NetName=NetLED8_1 Pin=R14-2
+Change Component DesignItemId : Designator=C18 Old DesignItemId=CAP-TANTALUM-7343 New DesignItemId=Header3
+Change Component Footprint: Designator=C18 Old Footprint=CAPC7343-STAR New Footprint=HDR3
+Change Component Comment : Designator=C18 Old Comment=107C New Comment=Header3
+Change Component Designator: OldDesignator=C19 NewDesignator=C20
+Change Component Designator: OldDesignator=C20 NewDesignator=C21
+Change Component Designator: OldDesignator=C21 NewDesignator=C22
+Change Component Designator: OldDesignator=C22 NewDesignator=C23
+Change Component Designator: OldDesignator=C23 NewDesignator=C24
+Change Component Designator: OldDesignator=C24 NewDesignator=C25
+Change Component Designator: OldDesignator=U4 NewDesignator=U3
+Added Component: Designator=C19(CAPC7343-STAR)
+Added Component: Designator=R15(SM-0805)
+Added Pin To Net: NetName=DHT11 Pin=C18-2
+Added Pin To Net: NetName=GND Pin=C18-3
+Added Pin To Net: NetName=3V3 Pin=C18-1
+Added Pin To Net: NetName=GND Pin=C18-2
+Added Pin To Net: NetName=LED4 Pin=R14-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R14-2
+Added Pin To Net: NetName=LED5 Pin=R14-1
+Added Pin To Net: NetName=NetLED8_1 Pin=R14-2
+Added Member To Class: ClassName=QT_Node2 Member=Component C25 104
+Added Member To Class: ClassName=QT_Node3 Member=Component R15 1K
+Added Room: Name=QT_Node2

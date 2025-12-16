@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>Common/QSliderVertical.qml</file>
+        <file>Img/Indicator.png</file>
+        <file>Img/speedImg.png</file>
+        <file>Img/tachoImg.png</file>
+    </qresource>
+</RCC>

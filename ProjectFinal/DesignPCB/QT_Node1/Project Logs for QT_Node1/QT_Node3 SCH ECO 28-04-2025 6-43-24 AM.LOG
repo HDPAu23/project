@@ -1,0 +1,9 @@
+Change Component Designator: Old Designator=LED4 New Designator=LED6
+Change Component Designator: Old Designator=LED5 New Designator=LED4
+Change Component Designator: Old Designator=LED6 New Designator=LED7
+Change Component Designator: Old Designator=LED7 New Designator=LED5
+Change Component Designator: Old Designator=LED? New Designator=LED11
+Change Component Designator: Old Designator=R10 New Designator=R12
+Change Component Designator: Old Designator=R11 New Designator=R10
+Change Component Designator: Old Designator=R12 New Designator=R13
+Change Component Designator: Old Designator=R13 New Designator=R11

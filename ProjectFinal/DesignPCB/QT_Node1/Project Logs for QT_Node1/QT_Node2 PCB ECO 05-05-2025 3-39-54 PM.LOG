@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=3V3 Pin=C18-1
+Removed Pin From Net: NetName=GND Pin=C18-2
+Removed Pin From Net: NetName=GND Pin=C18-3
+Removed Pin From Net: NetName=LED5 Pin=R14-1
+Removed Pin From Net: NetName=NetLED8_1 Pin=R14-2
+Change Component Footprint: Designator=C18 Old Footprint=HDR3 New Footprint=Header3
+Added Component: Designator=C19(CAPC7343-STAR)
+Added Component: Designator=R15(SM-0805)
+Added Pin To Net: NetName=DHT11 Pin=C18-2
+Added Pin To Net: NetName=3V3 Pin=C18-1
+Added Pin To Net: NetName=GND Pin=C18-2
+Added Pin To Net: NetName=LED4 Pin=R14-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R14-2
+Added Pin To Net: NetName=LED5 Pin=R14-1
+Added Pin To Net: NetName=NetLED8_1 Pin=R14-2
+Added Pin To Net: NetName=NETLABEL325 Pin=C18-1
+Added Net: Name=NETLABEL325
+Added Pin To Net: NetName=NETLABEL327 Pin=C18-3
+Added Net: Name=NETLABEL327
+Added Member To Class: ClassName=QT_Node2 Member=Component C19 107C
+Added Member To Class: ClassName=QT_Node3 Member=Component R15 1K

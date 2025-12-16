@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=LED5 Pin=R14-1
+Removed Pin From Net: NetName=NetLED8_1 Pin=R14-2
+Change Component DesignItemId : Designator=R26 Old DesignItemId=RM New DesignItemId=RES 1206
+Change Component Footprint: Designator=R26 Old Footprint=SM-0805 New Footprint=RES 1206
+Change Component Comment : Designator=R26 Old Comment=10K New Comment=?
+Added Component: Designator=R15(SM-0805)
+Added Component: Designator=R24(RES 1206)
+Added Component: Designator=R25(RES 1206)
+Added Pin To Net: NetName=LED4 Pin=R14-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R14-2
+Added Pin To Net: NetName=LED5 Pin=R14-1
+Added Pin To Net: NetName=NetLED8_1 Pin=R14-2
+Added Pin To Net: NetName=GND Pin=R24-1
+Added Pin To Net: NetName=ECT Pin=R24-2
+Added Pin To Net: NetName=3V3 Pin=R25-1
+Added Pin To Net: NetName=IO0 Pin=R25-2
+Added Member To Class: ClassName=QT_Node3 Member=Component R15 1K
+Added Member To Class: ClassName=QT_Node2 Member=Component R24 ?
+Added Member To Class: ClassName=QT_Node2 Member=Component R25 ?

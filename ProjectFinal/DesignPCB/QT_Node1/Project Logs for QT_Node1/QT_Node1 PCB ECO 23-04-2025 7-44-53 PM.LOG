@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=Net*_3 Pin=*-3
+Added Pin To Net: NetName=Net*_3 Pin=*-4
+Added Net: Name=Net*_3
+Added Room: Name=QT_Node1

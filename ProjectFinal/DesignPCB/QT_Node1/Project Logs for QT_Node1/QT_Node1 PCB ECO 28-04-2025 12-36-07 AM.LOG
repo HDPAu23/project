@@ -1,0 +1,30 @@
+Removed Pin From Net: NetName=NetLED3_1 Pin=LED1-1
+Removed Pin From Net: NetName=3V3 Pin=R1-1
+Removed Pin From Net: NetName=IO0 Pin=R1-2
+Removed Pin From Net: NetName=3V3 Pin=R2-1
+Removed Pin From Net: NetName=EN Pin=R2-2
+Removed Pin From Net: NetName=3V3 Pin=R5-1
+Removed Pin From Net: NetName=NetLED3_1 Pin=R5-2
+Change Component Footprint: Designator=LED3 Old Footprint=LED-0805-Red New Footprint=LED 3512
+Added Component: Designator=R7(SM-0805)
+Added Component: Designator=R8(SM-0805)
+Added Component: Designator=R9(SM-0805)
+Added Pin To Net: NetName=NetLED1_1 Pin=LED1-1
+Added Pin To Net: NetName=NetLED3_1 Pin=LED3-1
+Added Pin To Net: NetName=GND Pin=LED3-2
+Added Pin To Net: NetName=LED1 Pin=R1-1
+Added Pin To Net: NetName=NetLED1_1 Pin=R1-2
+Added Pin To Net: NetName=LED2 Pin=R2-1
+Added Pin To Net: NetName=NetLED2_1 Pin=R2-2
+Added Pin To Net: NetName=DEN Pin=R5-1
+Added Pin To Net: NetName=3V3 Pin=R5-2
+Added Pin To Net: NetName=3V3 Pin=R1-1
+Added Pin To Net: NetName=IO0 Pin=R1-2
+Added Pin To Net: NetName=3V3 Pin=R2-1
+Added Pin To Net: NetName=EN Pin=R2-2
+Added Pin To Net: NetName=3V3 Pin=R5-1
+Added Pin To Net: NetName=NetLED3_1 Pin=R5-2
+Added Member To Class: ClassName=QT_Node1 Member=Component LED3 LED
+Added Member To Class: ClassName=QT_Node1 Member=Component R7 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R8 1K
+Added Member To Class: ClassName=QT_Node1 Member=Component R9 1K

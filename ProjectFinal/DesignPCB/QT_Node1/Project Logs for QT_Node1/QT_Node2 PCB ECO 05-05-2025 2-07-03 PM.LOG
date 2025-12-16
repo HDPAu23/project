@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=LED5 Pin=R14-1
+Removed Pin From Net: NetName=NetLED8_1 Pin=R14-2
+Added Component: Designator=C?(DHT11)
+Added Component: Designator=R15(SM-0805)
+Added Pin To Net: NetName=LED4 Pin=R14-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R14-2
+Added Pin To Net: NetName=LED5 Pin=R14-1
+Added Pin To Net: NetName=NetLED8_1 Pin=R14-2
+Added Member To Class: ClassName=QT_Node2 Member=Component C? DHT11
+Added Member To Class: ClassName=QT_Node3 Member=Component R15 1K
+Added Room: Name=QT_Node1
+Added Room: Name=QT_Node2
+Added Room: Name=QT_Node3

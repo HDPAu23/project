@@ -1,0 +1,12 @@
+user.name=Huynh Dang Phuong Au
+user.email=huynhau2k3@gmail.com
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+remote.origin.url=https://github.com/tranvietan2001/Class_VKU_2025_02_cpp_qml
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+branch.main.remote=origin
+branch.main.merge=refs/heads/main
+branch.HDPA.remote=origin
+branch.HDPA.merge=refs/heads/HDPA

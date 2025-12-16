@@ -1,0 +1,30 @@
+import QtQuick 2.15
+import QtQuick.Window 2.15
+
+Window {
+    width: 640
+    height: 480
+    visible: true
+    title: qsTr("Hello World")
+    color: "yellow"
+
+    Rectangle{
+        id: rec1
+        width: 100
+        height: 50
+        x: 50
+        color: "cyan" 
+        radius: height/2
+        
+        property bool check: false
+        property int count: 0
+
+    }
+    Text {
+        id: text
+        text: qsTr("Button")
+        color: "red"
+        font.bold: true
+        anchors.centerIn: rec1
+    }
+}

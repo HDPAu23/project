@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=LED1 Pin=R10-1
+Removed Pin From Net: NetName=NetLED4_1 Pin=R10-2
+Removed Pin From Net: NetName=LED4 Pin=R13-1
+Removed Pin From Net: NetName=NetLED7_1 Pin=R13-2
+Removed Pin From Net: NetName=NetLED11_1 Pin=R20-2
+Added Component: Designator=R11(SM-0805)
+Added Component: Designator=R14(SM-0805)
+Added Pin To Net: NetName=3V3 Pin=R10-1
+Added Pin To Net: NetName=NetLED3_1 Pin=R10-2
+Added Pin To Net: NetName=LED1 Pin=R10-1
+Added Pin To Net: NetName=NetLED4_1 Pin=R10-2
+Added Pin To Net: NetName=LED3 Pin=R13-1
+Added Pin To Net: NetName=NetLED6_1 Pin=R13-2
+Added Pin To Net: NetName=LED4 Pin=R13-1
+Added Pin To Net: NetName=NetLED7_1 Pin=R13-2
+Added Pin To Net: NetName=EN Pin=R20-2
+Added Pin To Net: NetName=3V3 Pin=R21-1
+Added Pin To Net: NetName=NetLED11_1 Pin=R21-2
+Added Member To Class: ClassName=QT_Node3 Member=Component R12 1K
+Added Member To Class: ClassName=QT_Node3 Member=Component R14 1K

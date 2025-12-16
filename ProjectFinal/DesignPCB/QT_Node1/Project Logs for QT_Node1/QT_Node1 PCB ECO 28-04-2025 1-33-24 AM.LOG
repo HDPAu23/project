@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=GND Pin=ESP1-19
+Added Pin To Net: NetName=GND Pin=ESP1-15

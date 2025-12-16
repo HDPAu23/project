@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=GND Pin=C3-1
+Removed Pin From Net: NetName=IO0 Pin=C3-2
+Change Component DesignItemId : Designator=C4 Old DesignItemId=CM New DesignItemId=Header2
+Change Component DesignItemId : Designator=C3 Old DesignItemId=CM New DesignItemId=Header4
+Change Component Footprint: Designator=C4 Old Footprint=SM-0805 New Footprint=Header2
+Change Component Footprint: Designator=C3 Old Footprint=SM-0805 New Footprint=Header4
+Change Component Comment : Designator=C3 Old Comment=104 New Comment=Header4
+Change Component Comment : Designator=C4 Old Comment=106 New Comment=Header2
+Change Component Designator: OldDesignator=C5 NewDesignator=C7
+Change Component Designator: OldDesignator=C6 NewDesignator=C8
+Added Component: Designator=C5(SM-0805)
+Added Component: Designator=C6(SM-0805)
+Added Pin To Net: NetName=5V Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C3-4
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=IO0 Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=5V Pin=C4-2
+Added Pin To Net: NetName=RXD Pin=C3-2
+Added Pin To Net: NetName=RXD Pin=ESP1-34
+Added Net: Name=RXD
+Added Pin To Net: NetName=TXD Pin=C3-3
+Added Pin To Net: NetName=TXD Pin=ESP1-35
+Added Net: Name=TXD
+Added Member To Class: ClassName=QT_Node1 Member=Component C7 106
+Added Member To Class: ClassName=QT_Node1 Member=Component C8 104
